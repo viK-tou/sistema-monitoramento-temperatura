@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Monitoramento laboratorial</title><link rel="stylesheet" href="/styles.css"><style>[hidden]{display:none!important}</style></head>
+<body>
+  <main id="login-view" class="login-view">
+    <section class="login-card"><span class="mark">M</span><p class="eyebrow">MONITORAMENTO LABORATORIAL</p><h1>Acesse o sistema</h1><p>Identifique-se para consultar relatórios, avisos e solicitar alterações de temperatura.</p><p id="access-help" class="muted" hidden>Abra o sistema pelo servidor: <a href="http://localhost:5200">http://localhost:5200</a>. Abrir o arquivo index.html diretamente pela extensão não conecta à API.</p>
+      <form id="login-form"><label for="username">Crachá</label><input id="username" inputmode="numeric" pattern="[0-9]{7}" maxlength="7" autocomplete="username" required placeholder="7 dígitos"><label for="password">Senha</label><input id="password" type="password" minlength="5" maxlength="5" autocomplete="current-password" required placeholder="5 caracteres"><button class="primary" type="submit">Entrar</button></form>
+    </section>
+  </main>
+  <div id="app-view" hidden>
+    <header><div class="brand"><span class="mark">M</span><span>Monitoramento<small>AMBIENTES LABORATORIAIS</small></span></div><div class="session"><span id="connection">Conectando</span><span id="current-user"></span><button id="logout" class="link" type="button">Sair</button></div></header>
+    <main class="shell">
+      <div class="title-row"><div><p class="eyebrow">PAINEL OPERACIONAL</p><h1>Monitoramento de temperaturas</h1></div><span id="updated" class="muted">Aguardando leituras</span></div>
+      <nav class="tabs" aria-label="Seções do painel"><button class="tab active" data-tab="reports">Relatórios</button><button class="tab" data-tab="alerts">Avisos <span id="alert-count">0</span></button><button class="tab" data-tab="control">Controle de temperatura</button></nav>
+      <section id="reports" class="tab-panel"><div class="panel-toolbar"><div><h2>Relatório por sensor</h2><p class="muted">Cada média considera todas as leituras no período escolhido.</p></div><label>Período <select id="period"><option value="15">15 min</option><option value="60" selected>1 hora</option><option value="360">6 horas</option><option value="1440">24 horas</option></select></label></div><div id="temperature-chart" class="chart-panel" aria-label="Variação de temperatura por sensor ao longo do tempo"></div><div class="table-wrap"><table><thead><tr><th>Zona</th><th>Sensor</th><th>Amostras</th><th>Mínima</th><th>Média</th><th>Máxima</th><th>Última leitura</th></tr></thead><tbody id="report-table"><tr><td colspan="7">Aguardando dados dos sensores.</td></tr></tbody></table></div></section>
+      <section id="alerts" class="tab-panel" hidden><div class="panel-toolbar"><div><h2>Avisos dos sensores</h2><p class="muted">Inclui limites por zona e variações recorrentes.</p></div></div><div id="alert-list" class="cards"></div></section>
+      <section id="control" class="tab-panel" hidden><div class="panel-toolbar"><div><h2>Alterar temperatura do local</h2><p class="muted">A alteração é enviada ao sensor da zona e fica registrada na auditoria.</p></div></div><div id="control-list" class="control-grid"></div></section>
+      <p class="footnote">Protótipo de demonstração. Temperaturas e limites são fictícios.</p>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div><script src="/app.js" defer></script>
+</body></html>

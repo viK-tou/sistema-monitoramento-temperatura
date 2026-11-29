@@ -1,0 +1,22 @@
+Criação de Sistema distruido simulado.
+Não crie nem invente nenhum conteúdo ou funcionalidade sem a minha aprovação, para que o escopo se mantenha 
+inalterado.
+Utilize apenas esta pasta para a criação de novos arquivos, não busque em outras pastas nessa maquina.
+A aplicação é para um ambiente controlado, então não exagere nos detalhes pois estamos em um contexto de 
+protótipo.
+Utilize da memória o meu jeito de criação de código baseado nos chats voltados para criação de jogos Unity como base
+em específico "inventário no Unity6".
+Crie um repositório no gitHub vinculado a esse usuário intitulado Ativade 3 SD
+O código deve conter 3 etapas, a cada etapa salvar o contexto do que está realizado e o que falta a ser feito
+em um arquivo CHECKPOINT.md, que deve ser lido nas trocas de chat para que se mantenha o contexto da conversa:
+1 criação dos sensores simulados voltados para a utilização em áreas 
+ de laboratório, contendo sensor para áreas de coleta e mantimento de sangue, vacinas, remédios,
+ insumos para criação.
+2 criação do servidor em linguagem C# para realizar o monitoramento dos sensores, recebendo os dados e 
+ enviando alertas quando a temperatura passar a variar muito naquele ambiente. É possivel que a temperatura
+ seja controlada pelo usuário via API e o servidor apenas registre quem realizou a alteração assim como quando
+ e onde ela foi realizada
+3 criação de uma interface visual para o acesso ao servidor para receber os avisos e controlar a temperatura
+ remotamente, o acesso deve possuir um cadastro de usuário, e receber a localização da maquina que a está 
+ utilizando.
+Ao final de Cada etapa adicione um commit para o repositório dessa aplicação.

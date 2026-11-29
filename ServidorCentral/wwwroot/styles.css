@@ -1,0 +1,55 @@
+:root{
+  color-scheme:dark;
+  font-family:Inter,"Segoe UI",Arial,sans-serif;
+  color:#e4edf0;
+  background:#0b1419;
+  --green:#55d6a0;
+  --green-strong:#20ae7b;
+  --line:#263a42;
+  --muted:#8ca2a8;
+  --surface:#111f25;
+  --surface-raised:#17282f;
+  --cyan:#6dc8d4;
+  --amber:#f2bd64;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#19343c 0,transparent 58%),#0b1419}
+h1,h2,h3,p{margin-top:0}
+.login-view{min-height:100vh;display:grid;place-items:center;padding:24px}
+.login-card{width:min(440px,100%);background:linear-gradient(145deg,#172a31,#101d23);border:1px solid #2c4850;border-radius:18px;padding:36px;box-shadow:0 24px 70px #0008}
+.mark{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#173c37;color:var(--green);font-weight:800;box-shadow:inset 0 0 0 1px #3d7765}
+.eyebrow{font-size:10px;letter-spacing:1.5px;color:var(--cyan);margin:18px 0 9px;font-weight:700}
+.login-card h1{font-size:26px;letter-spacing:-.5px;margin-bottom:10px}
+.login-card p:not(.eyebrow),.muted,.control-card p{color:var(--muted);font-size:13px;line-height:1.55}
+a{color:var(--cyan)}
+form{display:grid;gap:11px;margin-top:24px}
+label{font-size:12px;font-weight:600;color:#c2d1d4}
+input,select{width:100%;height:41px;border:1px solid #344d55;border-radius:8px;padding:0 11px;font:inherit;color:#e4edf0;background:#0d191e;outline:none}
+input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #6dc8d421}
+.primary{height:41px;border:0;border-radius:8px;background:linear-gradient(135deg,#25b783,#168a69);color:#f5fffb;font-weight:700;cursor:pointer;box-shadow:0 5px 16px #0b80572b}
+.primary:hover{filter:brightness(1.1)}.primary:disabled{opacity:.55;cursor:not-allowed}
+header{height:72px;background:#0e1b20eF;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100vw - 1160px)/2));backdrop-filter:blur(12px)}
+.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:.2px}.brand small{display:block;font-size:9px;letter-spacing:1.3px;color:var(--muted);margin-top:3px}
+.session{display:flex;align-items:center;gap:14px;font-size:11px;color:#a3b8bc}.session #connection{color:var(--green)}
+.link{border:1px solid #35524e;border-radius:7px;padding:7px 12px;background:#142722;color:var(--green);font-weight:700;cursor:pointer}
+.shell{max-width:1160px;margin:42px auto;padding:0 28px}
+.title-row,.panel-toolbar{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.title-row h1{margin:0;font-size:29px;letter-spacing:-.7px}.title-row .muted{font-size:11px}
+.tabs{display:flex;gap:5px;border-bottom:1px solid var(--line);margin:30px 0 25px}
+.tab{border:0;background:transparent;padding:13px 16px;color:#8ca2a8;font-weight:650;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+.tab:hover{color:#d6e4e6}.tab.active{color:var(--green);border-color:var(--green)}.tab[hidden]{display:none}
+.tab span,.badge{background:#1c3938;color:var(--green);border-radius:12px;padding:3px 8px;font-size:10px}
+.panel-toolbar h2{margin:0;font-size:19px;letter-spacing:-.2px}.panel-toolbar label{display:flex;align-items:center;gap:9px}.panel-toolbar select{width:auto;min-width:100px}
+.table-wrap{margin-top:20px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:11px;box-shadow:0 8px 24px #0002}
+.chart-panel{margin-top:20px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:11px;box-shadow:0 8px 24px #0002}
+.chart-panel svg{display:block;width:100%;height:auto;max-height:310px}.chart-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.chart-heading h3{margin:0;font-size:14px}.chart-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.chart-legend span{display:flex;align-items:center;gap:6px}.chart-legend i{display:inline-block;width:9px;height:9px;border-radius:50%}
+table{border-collapse:collapse;width:100%;min-width:750px;font-size:12px}th,td{text-align:left;padding:15px 14px;border-bottom:1px solid #20333a}th{color:#8da4aa;font-size:10px;text-transform:uppercase;letter-spacing:.8px;background:#15262c}td{color:#c6d5d8}td strong{color:var(--green);font-size:13px}tr:last-child td{border:0}tbody tr:hover{background:#162a30}
+.cards,.control-grid{display:grid;gap:12px;margin-top:20px}
+.notice,.control-card{background:linear-gradient(145deg,#15262c,#111e24);border:1px solid var(--line);border-radius:11px;padding:18px;display:flex;gap:14px;box-shadow:0 8px 24px #0002}
+.notice h3,.control-card h3{font-size:14px;margin-bottom:6px;color:#e2edef}.notice p{margin:0 0 8px;font-size:12px;color:#c5d3d5}.notice small{color:var(--muted);font-size:10px}
+.badge{height:min-content;color:var(--amber);background:#3b3020;text-transform:uppercase;letter-spacing:.4px}
+.control-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.control-card{display:block}.control-card p{font-size:11px}.control-card form{margin-top:14px}.authorize{display:flex;align-items:center;gap:8px;font-weight:400}.authorize input{width:15px;height:15px;accent-color:var(--green)}
+.empty{padding:30px;border:1px dashed #345058;border-radius:10px;color:var(--muted);text-align:center;background:#101d22}
+.footnote{text-align:center;color:#687f85;font-size:10px;margin:34px 0}
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,15px);opacity:0;transition:.2s;background:#173b31;color:#eafff4;padding:12px 17px;border:1px solid #2a6754;border-radius:9px;font-size:12px;box-shadow:0 12px 32px #0006;z-index:10}#toast.show{opacity:1;transform:translate(-50%,0)}#toast.error{background:#482426;border-color:#803e41}
+@media(max-width:700px){header{padding:0 16px}.session{gap:8px}.session #connection{display:none}.session #current-user{max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.shell{margin:28px auto;padding:0 16px}.title-row,.panel-toolbar{align-items:start;flex-direction:column}.title-row h1{font-size:24px}.control-grid{grid-template-columns:1fr}.tabs{overflow:auto;margin-top:22px}.tab{padding:12px 11px;font-size:12px}.login-card{padding:28px}}
